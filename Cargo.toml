@@ -13,7 +13,7 @@ keywords = ["terminal", "tui", "runbook", "editor", "markdown"]
 categories = ["command-line-utilities", "development-tools"]
 
 [dependencies]
-ansi-to-tui = "8.0.1"
+ansi-to-tui = "9.0.0"
 anyhow = "1.0.104"
 chacha20poly1305 = "0.11.0"
 chrono = { version = "0.4.45", features = ["serde"] }
