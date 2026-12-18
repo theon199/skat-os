@@ -30,7 +30,7 @@ serde_yaml = "0.9.34"
 sha2 = "0.11.1"
 ssh2 = { version = "0.9.7", features = ["vendored-openssl"] }
 tokio = { version = "1.54.1", features = ["full"] }
-walkdir = "2.5.0"
+walkdir = "3.1.1"
 
 [dev-dependencies]
 tempfile = "3.27.0"
